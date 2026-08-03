@@ -1,0 +1,79 @@
+# ============================================
+# Leads Generator - .gitignore (raiz do monorepo)
+# Cobre backend/ e frontend/
+# ============================================
+
+# Dependências
+node_modules/
+**/node_modules/
+jspm_packages/
+
+# Variáveis de ambiente / segredos
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Builds / artefatos de produção
+build/
+dist/
+dist-ssr/
+**/build/
+**/dist/
+.next/
+out/
+*.tsbuildinfo
+
+# Bancos de dados locais
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.rdb
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Cache
+.cache/
+.eslintcache
+.parcel-cache/
+.vite/
+
+# Cobertura de testes
+coverage/
+.nyc_output/
+
+# Arquivos temporários
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+*~
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores / IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
